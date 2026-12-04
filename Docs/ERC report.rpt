@@ -1,0 +1,379 @@
+ERC report (2026-12-04T12:21:17+0530, Encoding UTF8)
+
+***** Sheet /
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(56.64 mm, 77.22 mm): Symbol #PWR011 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(99.06 mm, 38.86 mm): Symbol U2 Pin 1 [A0, Input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(56.39 mm, 97.28 mm): Horizontal Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(109.22 mm, 48.01 mm): Vertical Wire, length 1.02 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(109.22 mm, 49.02 mm): Symbol #PWR03 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.38 mm, 43.94 mm): Vertical Wire, length 4.06 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.38 mm, 48.01 mm): Horizontal Wire, length 10.16 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.63 mm, 51.05 mm): Vertical Wire, length 7.87 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(122.43 mm, 48.51 mm): Horizontal Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(122.68 mm, 48.51 mm): Symbol U1 Pin 1 [A0, Input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(122.68 mm, 51.05 mm): Horizontal Wire, length 3.05 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(119.63 mm, 58.93 mm): Horizontal Wire, length 13.21 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.84 mm, 43.43 mm): Symbol #FLG03 Pin 1 [Power output, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.84 mm, 58.42 mm): Vertical Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.84 mm, 58.67 mm): Vertical Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.84 mm, 58.93 mm): Vertical Wire, length 1.02 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(132.84 mm, 59.94 mm): Symbol #PWR04 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(143.00 mm, 53.59 mm): Horizontal Wire, length 2.03 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(145.03 mm, 53.59 mm): Vertical Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.23 mm, 153.16 mm): Symbol Y1 Pin 2 [2, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.23 mm, 153.16 mm): Vertical Wire, length 0.51 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(145.03 mm, 58.42 mm): Horizontal Wire, length 12.19 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(53.34 mm, 153.67 mm): Horizontal Wire, length 23.11 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(156.72 mm, 39.12 mm): Horizontal Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(156.72 mm, 42.16 mm): Symbol R1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(156.72 mm, 42.16 mm): Vertical Wire, length 3.05 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(30.23 mm, 160.78 mm): Vertical Wire, length 3.05 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(161.04 mm, 39.12 mm): Horizontal Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(161.04 mm, 39.12 mm): Vertical Wire, length 5.33 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(53.34 mm, 163.83 mm): Horizontal Wire, length 23.11 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(97.54 mm, 136.65 mm): Vertical Wire, length 5.84 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.22 mm, 142.49 mm): Horizontal Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.86 mm, 42.42 mm): Vertical Wire, length 3.30 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(165.86 mm, 42.42 mm): Symbol R2 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(97.54 mm, 142.49 mm): Horizontal Wire, length 4.57 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.22 mm, 146.05 mm): Vertical Wire, length 3.56 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(88.90 mm, 146.05 mm): Horizontal Wire, length 4.32 mm
+[lib_symbol_mismatch]: Symbol 'DS1337S_' doesn't match copy in library 'DS1337S_'
+    ; warning
+    @(71.12 mm, 158.75 mm): Symbol U3 [DS1337S_]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(102.11 mm, 142.49 mm): Vertical Wire, length 4.57 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(102.11 mm, 142.49 mm): Horizontal Wire, length 6.60 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(88.90 mm, 152.91 mm): Vertical Wire, length 0.76 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(102.11 mm, 147.07 mm): Symbol R5 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.71 mm, 142.49 mm): Horizontal Wire, length 9.40 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.71 mm, 142.49 mm): Vertical Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.73 mm, 152.91 mm): Horizontal Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(88.90 mm, 151.13 mm): Horizontal Wire, length 9.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(98.55 mm, 151.13 mm): Vertical Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(93.73 mm, 156.97 mm): Vertical Wire, length 4.06 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.71 mm, 147.32 mm): Symbol R6 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(98.55 mm, 155.45 mm): Horizontal Wire, length 3.56 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(118.11 mm, 142.49 mm): Vertical Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(102.11 mm, 154.69 mm): Vertical Wire, length 0.76 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.31 mm, 89.66 mm): Symbol #PWR09 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.31 mm, 89.66 mm): Symbol R7 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.71 mm, 154.94 mm): Vertical Wire, length 2.03 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(108.71 mm, 156.97 mm): Horizontal Wire, length 14.99 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(169.93 mm, 89.41 mm): Vertical Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(118.11 mm, 154.43 mm): Symbol C1 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(118.11 mm, 154.43 mm): Symbol #PWR02 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(180.34 mm, 76.71 mm): Symbol #PWR010 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.31 mm, 110.49 mm): Symbol C10 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(162.31 mm, 110.49 mm): Symbol #PWR07 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(181.10 mm, 89.41 mm): Symbol D1 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(181.10 mm, 89.41 mm): Horizontal Wire, length 11.18 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(169.93 mm, 110.49 mm): Horizontal Wire, length 16.51 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(187.96 mm, 76.71 mm): Symbol C4 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(163.32 mm, 123.44 mm): Symbol C2 Pin 2 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(163.32 mm, 123.44 mm): Symbol #PWR08 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(196.09 mm, 76.71 mm): Horizontal Wire, length 8.13 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(170.94 mm, 123.44 mm): Horizontal Wire, length 15.49 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.33 mm, 89.41 mm): Horizontal Wire, length 6.60 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 110.49 mm): Vertical Wire, length 0.76 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 111.25 mm): Horizontal Wire, length 8.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 111.25 mm): Vertical Wire, length 2.03 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 113.28 mm): Symbol Y2 Pin 2 [2, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(196.09 mm, 97.28 mm): Vertical Wire, length 20.57 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 120.90 mm): Vertical Wire, length 2.03 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(186.44 mm, 122.94 mm): Vertical Wire, length 0.51 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(194.82 mm, 111.25 mm): Vertical Wire, length 3.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.44 mm, 97.28 mm): Horizontal Wire, length 6.35 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.33 mm, 112.52 mm): Vertical Wire, length 23.11 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(194.82 mm, 115.06 mm): Horizontal Wire, length 7.62 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.07 mm, 117.60 mm): Vertical Wire, length 5.33 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(195.07 mm, 122.94 mm): Horizontal Wire, length 8.64 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.44 mm, 112.52 mm): Horizontal Wire, length 7.11 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(188.98 mm, 135.38 mm): Symbol R4 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.44 mm, 117.60 mm): Horizontal Wire, length 7.37 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(202.44 mm, 117.60 mm): Symbol U4 Pin 8 [PB7, Bidirectional, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(196.60 mm, 135.38 mm): Horizontal Wire, length 5.84 mm
+[lib_symbol_mismatch]: Symbol 'ATMEGA328PB-AUR' doesn't match copy in library 'ATMEGA328PB-AUR'
+    ; warning
+    @(220.22 mm, 115.06 mm): Symbol U4 [ATMEGA328PB-AUR]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.00 mm, 89.66 mm): Horizontal Wire, length 2.79 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.00 mm, 92.20 mm): Horizontal Wire, length 2.79 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(240.79 mm, 89.66 mm): Horizontal Wire, length 6.86 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(240.79 mm, 92.20 mm): Vertical Wire, length 2.54 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(247.65 mm, 89.66 mm): Horizontal Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(247.65 mm, 80.01 mm): Vertical Wire, length 9.65 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.22 mm, 89.41 mm): Vertical Wire, length 21.08 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.22 mm, 89.41 mm): Horizontal Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 89.41 mm): Vertical Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 89.66 mm): Horizontal Wire, length 6.10 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 89.66 mm): Horizontal Wire, length 13.21 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 93.98 mm): Vertical Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(238.00 mm, 140.46 mm): Symbol #PWR05 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 101.60 mm): Symbol C5 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 101.60 mm): Vertical Wire, length 37.34 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.22 mm, 118.11 mm): Symbol D2 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 118.11 mm): Horizontal Wire, length 0.25 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 122.43 mm): Symbol R3 Pin 1 [Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 122.43 mm): Vertical Wire, length 4.32 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 130.05 mm): Vertical Wire, length 8.89 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(271.78 mm, 89.66 mm): Vertical Wire, length 3.30 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 138.94 mm): Vertical Wire, length 1.78 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(252.48 mm, 140.72 mm): Symbol #PWR06 Pin 1 [Power input, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(271.78 mm, 103.12 mm): Symbol BT1 Pin 2 [-, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(271.78 mm, 103.12 mm): Vertical Wire, length 35.81 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 138.94 mm): Horizontal Wire, length 4.83 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(258.57 mm, 138.94 mm): Horizontal Wire, length 6.10 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(263.40 mm, 138.94 mm): Horizontal Wire, length 8.38 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(263.40 mm, 146.05 mm): Vertical Wire, length 7.11 mm
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(263.40 mm, 146.05 mm): Symbol #FLG02 Pin 1 [Power output, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(113.28 mm, 75.18 mm): Symbol J1 Pin 4 [Pin_4, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(114.55 mm, 104.65 mm): Symbol J3 Pin 5 [Pin_5, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(146.56 mm, 73.91 mm): Symbol J2 Pin 4 [Pin_4, Passive, Line]
+[endpoint_off_grid]: Symbol pin or wire end off connection grid
+    ; warning
+    @(144.27 mm, 106.93 mm): Symbol J4 Pin 5 [Pin_5, Passive, Line]
+
+***** Sheet /CONNECTORS/
+
+ ** ERC messages: 124  Errors 0  Warnings 124
